@@ -3,6 +3,6 @@ description: "Open-source, agent-driven video editing toolkit for trimming clips
 source_url: "https://github.com/Orkas-AI/Orkas-VideoStudio"
 category: "Design & Media"
 tags: ["open-source", "ai-powered"]
-markdown: "## Details\n\n- Alternative to: CapCut for trimming, captioning, and exporting edited videos\n- Interface: Command line with a project workspace for compatible coding agents\n\n## Pricing\n\nOpen source. Optional media generation uses configured provider accounts and can incur separate charges.\n\n## Links\n\n- Website: <https://orkas.ai/?source=github>\n- Repository: <https://github.com/Orkas-AI/Orkas-VideoStudio>\n\nLicense: MIT.\n"
+markdown: "## Details\n\n- Alternative to: CapCut for trimming, captioning, and exporting edited videos\n- Interface: Command line with a project workspace for compatible coding agents\n\n## Pricing\n\nOpen source. Optional media generation uses configured provider accounts and can incur separate charges.\n\n## Links\n\n- Website: <https://orkas.ai/>\n- Repository: <https://github.com/Orkas-AI/Orkas-VideoStudio>\n\nLicense: MIT.\n"
 updated_at: "2026-12-22 12:09"
 relations: [{"type": "open_source_alternative_to", "name": "CapCut", "url": "https://www.capcut.com/"}]

@@ -9,7 +9,7 @@ Open source. Optional media generation uses configured provider accounts and can
 
 ## Links
 
-- Website: <https://orkas.ai/?source=github>
+- Website: <https://orkas.ai/>
 - Repository: <https://github.com/Orkas-AI/Orkas-VideoStudio>
 
 License: MIT.
