@@ -1,0 +1,8 @@
+name: "Health Vietnam"
+description: "Open-content multilingual clinical reference directory with 60 browser-private calculators (60/60 via MCP), 52 health quizzes across 28 specialties, 134,700+ Vietnam medical & BHYT facilities, 5 Agent Skills, and a 12-tool zero-auth Remote MCP."
+source_url: "https://github.com/healthvietnam/healthvietnam.com"
+category: "AI & Machine Learning"
+tags: ["open-source", "ai-powered", "api"]
+markdown: "## Details\n\n- Alternative to: MDCalc, UpToDate consumer reference, and commercial clinical calculator portals\n- Interface: Web app, zero-auth Streamable HTTP MCP server (`https://healthvietnam.com/mcp`, 12 read-only tools), 5 installable `SKILL.md` agent skills, and OpenAPI JSON spec\n\n## Pricing\n\nFree and open-content (`CC-BY-4.0`) with zero paywalls, zero sign-up, browser-private client-side computation, and Zero-PHI analytics. Educational reference only.\n\n## Links\n\n- Website: <https://healthvietnam.com>\n- Repository: <https://github.com/healthvietnam/healthvietnam.com>\n- MCP Endpoint: <https://healthvietnam.com/mcp>\n- OpenAPI: <https://healthvietnam.com/openapi.json>\n\nLicense: CC-BY-4.0.\n"
+updated_at: "2026-12-23 10:10"
+relations: [{"type": "open_source_alternative_to", "name": "MDCalc", "url": "https://www.mdcalc.com/"}]
