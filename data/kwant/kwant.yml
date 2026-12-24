@@ -1,0 +1,11 @@
+name: "kwant"
+description: "Self-hosted team of AI agents in one Rust binary, positioned as an alternative to Grok Bot, Claude Duet and OpenAI Dots. Bots share chats, hand work to each other, run routines on a schedule and ask before risky steps. Free under AGPL-3.0; model use runs on your own accounts or API keys."
+source_url: "https://kwant.si/"
+category: "AI & Machine Learning"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/kwant.si.ico"
+markdown: "## Details\n\n- Positioned as an alternative to: Grok Bot, Claude Duet, OpenAI Dots\n- Runs on: macOS, Windows (beta), Linux (beta), Docker or a server\n- Language: Rust, with a React interface and SQLite\n- Models: Claude, Codex or Grok CLI logins, API keys, or an OpenAI-compatible server\n\n## Pricing\n\nFree and open source (AGPL-3.0). Model use runs on your own accounts or API keys.\n\n## Links\n\n- Website: <https://kwant.si/>\n- Repository: <https://github.com/alexsergivan/kwant>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-24 08:50"
