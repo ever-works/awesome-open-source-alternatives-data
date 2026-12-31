@@ -1,0 +1,13 @@
+name: "Pixlift"
+description: "Screen capture for Mac: screenshots and recordings, saved or copied; text and color, copied."
+source_url: "https://geragaraza.com/apps/pixlift/"
+category: "Design & Media"
+tags:
+  - "open-source"
+icon_url: "https://geragaraza.com/assets/pixlift/icon-1024.png"
+markdown: "## Details\n\n- Alternative to: CleanShot X\n- Runs on: macOS 13 or later, Apple silicon\n- Language: Swift\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://geragaraza.com/apps/pixlift/>\n- Repository: <https://github.com/geragarazagh/pixlift>\n\nLicense: MIT.\n"
+updated_at: "2026-12-30 14:00"
+relations:
+  - type: open_source_alternative_to
+    name: CleanShot X
+    url: https://cleanshot.com
