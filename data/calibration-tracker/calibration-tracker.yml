@@ -1,0 +1,13 @@
+name: "Calibration Tracker"
+description: "Recalibration schedule for gauges and instruments in the browser: import a CSV or paste rows from Excel, see overdue and due-soon items, log As found/As left results and print due-date stickers. No account; data stays on the device."
+source_url: "https://jarbaslabs.dev/calibration/"
+category: "HR & Operations"
+tags:
+  - "open-source"
+icon_url: "https://icons.duckduckgo.com/ip3/jarbaslabs.dev.ico"
+markdown: "## Details\n\n- Alternative to: GAGEtrak\n- Runs on: any modern browser, no install or account\n- Language: JavaScript\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://jarbaslabs.dev/calibration/>\n- Repository: <https://github.com/jarbaslabs/calibration-tracker>\n\nLicense: MIT.\n"
+updated_at: "2026-12-31 18:30"
+relations:
+  - type: open_source_alternative_to
+    name: GAGEtrak
+    url: https://gagetrak.com/
